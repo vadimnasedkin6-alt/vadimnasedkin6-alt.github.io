@@ -3092,27 +3092,27 @@
 
                         <form id="authForm" autocomplete="off" novalidate>
                             <div class="field-group">
-                                <div class="field-label-row">
-                                    <label class="field-label" for="authNick">Никнейм</label>
-                                    <span class="field-hint" id="nickCounter">0 / 24</span>
-                                </div>
-                                <div class="input-wrap">
-                                    <input type="text" id="authNick" class="text-input no-ligatures" placeholder="например, gash" minlength="3" maxlength="24" required />
-                                </div>
-                                <div class="nick-status" id="nickStatus"></div>
+                              <div class="field-label-row">
+                                <label class="field-label" for="authNick">Никнейм</label>
+                                <span class="field-hint" id="nickCounter">0 / 24</span>
+                              </div>
+                              <div class="input-wrap">
+                                <input type="text" id="authNick" class="text-input no-ligatures" minlength="3" maxlength="24" required />
+                              </div>
+                              <div class="nick-status" id="nickStatus"></div>
                             </div>
-
+                
                             <div class="field-group">
-                                <div class="field-label-row">
-                                    <label class="field-label" for="authPass">Пароль</label>
-                                    <span class="field-hint">от 4 символов</span>
-                                </div>
-                                <div class="input-wrap">
-                                    <input type="password" id="authPass" class="text-input has-action no-ligatures" placeholder="••••••••" minlength="4" maxlength="64" required />
-                                    <button type="button" class="pass-toggle" id="passToggle" aria-label="Показать пароль" title="Показать пароль"></button>
-                                </div>
+                              <div class="field-label-row">
+                                <label class="field-label" for="authPass">Пароль</label>
+                                <span class="field-hint">от 4 символов</span>
+                              </div>
+                              <div class="input-wrap">
+                                <input type="password" id="authPass" class="text-input has-action no-ligatures" minlength="4" maxlength="64" required />
+                                <button type="button" class="pass-toggle" id="passToggle" aria-label="Показать пароль" title="Показать пароль"></button>
+                              </div>
                             </div>
-
+                
                             <button type="submit" class="btn btn-primary auth-submit" id="authSubmitBtn">Войти</button>
                         </form>
 
